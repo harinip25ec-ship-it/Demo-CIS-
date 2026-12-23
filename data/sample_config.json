@@ -1,0 +1,7 @@
+{
+  "firewall_enabled": false,
+  "automatic_updates": true,
+  "screen_lock_minutes": 30,
+  "guest_account_enabled": false,
+  "audit_logging_enabled": true
+}

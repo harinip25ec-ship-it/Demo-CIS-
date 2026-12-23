@@ -1,0 +1,57 @@
+[
+  {
+    "rule_id": "DEMO-01",
+    "title": "Firewall enabled",
+    "category": "Network security",
+    "severity": "High",
+    "config_key": "firewall_enabled",
+    "expected": true,
+    "explanation": "A host firewall helps restrict unwanted network connections. A disabled firewall can increase exposure to network-based threats.",
+    "remediation": "Ask an authorized system administrator to review the host firewall policy and enable an approved configuration if appropriate.",
+    "source_note": "Illustrative CIS-style check; not an official CIS control identifier or benchmark excerpt."
+  },
+  {
+    "rule_id": "DEMO-02",
+    "title": "Automatic security updates enabled",
+    "category": "Patch management",
+    "severity": "Medium",
+    "config_key": "automatic_updates",
+    "expected": true,
+    "explanation": "Timely security updates help address known vulnerabilities in operating-system components.",
+    "remediation": "Review the organization's patch-management policy and configure an approved update schedule.",
+    "source_note": "Illustrative CIS-style check; validate against the applicable benchmark."
+  },
+  {
+    "rule_id": "DEMO-03",
+    "title": "Screen lock timeout configured",
+    "category": "Access control",
+    "severity": "Medium",
+    "config_key": "screen_lock_minutes",
+    "expected": 10,
+    "explanation": "A reasonable idle lock timeout reduces the chance of an unattended session being accessed by another person.",
+    "remediation": "Set an idle screen-lock timeout that meets your organization's security policy.",
+    "source_note": "Simplified demonstration rule; actual benchmark values depend on platform and benchmark version."
+  },
+  {
+    "rule_id": "DEMO-04",
+    "title": "Guest account disabled",
+    "category": "Account security",
+    "severity": "High",
+    "config_key": "guest_account_enabled",
+    "expected": false,
+    "explanation": "Unused shared or guest access can make accountability and access control more difficult.",
+    "remediation": "Have an administrator review whether guest access is required and disable it when policy permits.",
+    "source_note": "Illustrative CIS-style check; not an official CIS control identifier or benchmark excerpt."
+  },
+  {
+    "rule_id": "DEMO-05",
+    "title": "Audit logging enabled",
+    "category": "Logging and monitoring",
+    "severity": "High",
+    "config_key": "audit_logging_enabled",
+    "expected": true,
+    "explanation": "Security logs support investigation, accountability, and detection of suspicious activity.",
+    "remediation": "Confirm that required audit events are enabled and that logs are retained according to policy.",
+    "source_note": "Illustrative CIS-style check; validate event requirements for the target platform."
+  }
+]
